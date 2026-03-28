@@ -15,6 +15,7 @@
                 <data android:scheme="https"/>
                 <data android:host="lectormanga.com"/>
                 <data android:host="zonatmo.com"/>
+                <data android:host="zonatmo.to"/>
                 <data android:pathPattern="/library/..*/..*/..*"/>
             </intent-filter>
         </activity>
